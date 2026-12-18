@@ -1,0 +1,18 @@
+{
+    "filename": "C:\\Users\\alessandrodeiturbe\\Documents\\GitHub\\electronic_etudes_patch\\cues_data\\movements.json",
+    "currentMovement": 3,
+    "movements": {
+        "1": { "arrayOfCues": [] },
+        "3": {
+            "arrayOfCues": [
+                {
+                    "arrayEvents": [
+                        { "eventType": "sonozero", "eventData": 0 },
+                        { "eventType": "routing", "eventData": 0 },
+                        { "eventType": "m_processes", "eventData": 0 }
+                    ]
+                }
+            ]
+        }
+    }
+}
